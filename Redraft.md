@@ -13,7 +13,9 @@ This section links you to the formula used to calculate fantasy points.
 
 ### Table and Player Selection
 Here is the brunt of the application. The user should select a year which will render a table that displays player name, pick, and where they would fall if they were redrafted today. The table is also conveniently sorted based on redraft order in case you need to use it to make a split second fantasy decision on draft night. After selecting the year it may take a few seconds to fetch and render the data. 
+
 Additionally, the user can select a player by clicking on their name. This will highlight the row pink and populate the text area to the right with information about the selected player including his name, position, and **current** team.
+
 There is also a link to the player's wikipedia page if one exists, otherwise the page will return a 404 error.
 Lastly, this section shows who the biggest steal and bust of the draft were based on the fantasy points they accumulated over their respective careers. Note this is not necessarily the best and worst players in the draft as this is a common incorrect conclusion to run into. This specific section was in hopes that later in the draft if the user needs a quick filler selection. Here is one that might have the potential to make an impact.
 
